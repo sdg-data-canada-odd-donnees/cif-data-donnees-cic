@@ -542,18 +542,18 @@
   15-2-1:
     base_value: 42.0
     base_year: 2019.0
-    current_value: 39.0
-    current_year: 2025.0
+    current_value: 40.0
+    current_year: 2024.0
     direction: 1
     limit: null
-    progress_value: -0.23482720855219033
-    score: -3.478454529874411
+    progress_value: -0.18576295071190677
+    score: -3.274018486731302
     sign: 1
     status: deterioration
     target: 60.0
     target_year: 2026.0
   progress_status: deterioration
-  score: -3.478454529874411
+  score: -3.274018486731302
 15-3-1:
   15-3-1 / By species group:
     base_value: 0.9339
