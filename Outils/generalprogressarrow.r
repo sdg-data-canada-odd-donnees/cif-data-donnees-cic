@@ -65,24 +65,24 @@ sdg_scores$sdg_label <- paste0("SDG ", sdg_scores$sdg)
 plot_scores <- sdg_scores$mean_score
 
 # Increase left margin to make room for y-axis labels
-par(mar = c(5, 10, 4, 2) + 0.1)
+par(mar = c(7, 4, 4, 2) + 0.1) # par(mar = c(7, 4, 4, 2) + 0.1) vs par(mar = c(5, 10, 4, 2) + 0.1) to reverse if want to switch axis
 
 # Create horizontal positions for SDGs
 icon_positions <- seq_along(plot_scores)
 
 # Create empty chart
 plot(
-  x = icon_positions,
-  y = plot_scores,
+  x = plot_scores, # reverse if want to switch axis
+  y = icon_positions,
   type = "n",
-  xlim = c(0.5, length(plot_scores) + 0.5),
-  ylim = c(-5, 5),
+  xlim = c(-5, 5), # reverse if want to switch axis
+  ylim = c(0.5, length(plot_scores) + 0.5),
   xaxt = "n",
   yaxt = "n",
   xlab = "",
   ylab = "",
-  main = "Canada's progress towards the Sustainable Development Goals from 2015 to 2027, by goal, Canadian Indicator Framework",
-  las = 2
+#  main = "Canada's progress towards the Sustainable Development Goals from 2015 to 2027, by goal, Canadian Indicator Framework",
+  las = 1 # reverse if want to switch axis (1 vs 2))
 )
 
 # Allow SDG icons to appear outside plotting area
@@ -101,25 +101,61 @@ for (i in seq_along(icon_positions)) {
   icon <- readPNG(icon_file)
 
   # Add icon centered at its actual mean score
+  #play with Xs to make icones narrower, to be able to widden the pictore to make them square. Mostly relevent when the graph is at horizontal.
   rasterImage(
     icon,
-    xleft   = icon_positions[i] - 0.45,
-    ybottom = plot_scores[i] - 0.45,
-    xright  = icon_positions[i] + 0.45,
-    ytop    = plot_scores[i] + 0.45
+    xleft   = plot_scores[i] - 0.25, # reverse if want to switch axis
+    ybottom = icon_positions[i] - 0.45,
+    xright  = plot_scores[i] + 0.25, # reverse if want to switch axis
+    ytop    = icon_positions[i] + 0.45
+
   )
 }
 
-# Draw horizontal reference line at -5
-#abline(
-#  h = 0,
-#  col = "black",
-#  lwd = 1
-#)
+# ligne à 0
+abline(
+  v = 0, # devient h= pour horizontal. V= vertical
+  col = "black",
+  lwd = 1,
+  lty = "dotted",
+  xpd = FALSE # make it confined in plot box
+)
+# ligne à -2.5
+abline(
+  v = -2.5, # devient h= pour horizontal. V= vertical
+  col = "black",
+  lwd = 1,
+  lty = "dotted",
+  xpd = FALSE # make it confined in plot box
+)
+# ligne à 2.5
+abline(
+  v = 2.5, # devient h= pour horizontal. V= vertical
+  col = "black",
+  lwd = 1,
+  lty = "dotted",
+  xpd = FALSE # make it confined in plot box
+)
+# ligne à 5
+abline(
+  v = 5, # devient h= pour horizontal. V= vertical
+  col = "black",
+  lwd = 1,
+  lty = "dotted",
+  xpd = FALSE # make it confined in plot box
+)
+# ligne à -5
+abline(
+  v = -5, # devient h= pour horizontal. V= vertical
+  col = "black",
+  lwd = 1,
+  lty = "dotted",
+  xpd = FALSE # make it confined in plot box
+)
 
 # Draw y-axis with ticks at category boundaries
 axis(
-  side = 2,
+  side = 1, # reverse if want to switch axis (1 vs 2))
   at = c(-5, -2.5, 0, 2.5, 5),
   labels = FALSE
 )
@@ -132,20 +168,20 @@ mtext(
     "Progress made but\nacceleration needed",
     "On track"
   ),
-  side = 2,
+  side = 1, # reverse if want to switch axis (1 vs 2))
   at = c(-3.75, -1.25, 1.25, 3.75),
   line = 1.5,
-  las = 2,
+  las = 1, # reverse if want to switch axis (1 vs 2))
   cex = 0.75
 )
 
 # Target achieved corresponds specifically to +5
 mtext(
   text = "Target achieved",
-  side = 2,
+  side = 1, # reverse if want to switch axis (1 vs 2))
   at = 5,
   line = 1.5,
-  las = 2,
+  las = 1, # reverse if want to switch axis (1 vs 2))
   cex = 0.75
 )
 
