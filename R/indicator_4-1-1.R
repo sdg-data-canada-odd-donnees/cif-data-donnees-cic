@@ -121,8 +121,8 @@ hs_completion_2021 <- raw_data_2021 %>%
   mutate(`Age group` = recode(`Age group`, "Total - Age" = "Total"),
          Gender = recode(Gender, "Total - Gender" = "Total"),
          `Selected demographic characteristics` = case_match(`Selected demographic characteristics`, 
-                                                             "Total - Indigenous identity" ~ "Total",
-                                                             "Inuk (Inuit)" ~ "Inuk (Inuit)",
+                                                               "Total - Indigenous identity" ~ "Total",
+                                                               "Inuk (Inuit)" ~ "Inuk (Inuit)",
                                                              .default = `Selected demographic characteristics`)
   ) %>%
   # remove geocode values for Canada
