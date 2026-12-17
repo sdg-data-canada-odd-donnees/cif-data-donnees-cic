@@ -1099,11 +1099,11 @@
   3-13-1:
     base_value: 7.8
     base_year: 2016.0
-    current_value: 13.7
+    current_value: 13.8
     current_year: 2025.0
     direction: -1
     limit: null
-    progress_value: -3.087134226658447
+    progress_value: -3.1282711140497246
     score: -5.0
     sign: 1
     status: deterioration
@@ -1928,11 +1928,11 @@
   9-5-1:
     base_value: 0.24
     base_year: 2015.0
-    current_value: 0.153
+    current_value: 0.1534
     current_year: 2025.0
     direction: -1
     limit: null
-    progress_value: 0.04402173370954321
+    progress_value: 0.043772098299171947
     score: 5.0
     sign: 1
     status: substantial_progress
@@ -1944,27 +1944,27 @@
   9-6-1:
     base_value: 564.0
     base_year: 2015.0
-    current_value: 15427.0
+    current_value: 15445.0
     current_year: 2026.0
     direction: 1
     limit: null
-    progress_value: 1.0835796217262599
-    score: 3.454200880028502
+    progress_value: 1.084021833864394
+    score: 3.4573595571099807
     sign: 1
     status: substantial_progress
     target: 37929.0
     target_year: 2030.0
   progress_status: substantial_progress
-  score: 3.454200880028502
+  score: 3.4573595571099807
 9-7-1:
   9-7-1:
     base_value: 58.2
     base_year: 2015.0
-    current_value: 59.5
+    current_value: 59.4
     current_year: 2025.0
     direction: 1
     limit: null
-    progress_value: 0.21954929987292612
+    progress_value: 0.20281495022658697
     score: 5.0
     sign: 1
     status: target_achieved
