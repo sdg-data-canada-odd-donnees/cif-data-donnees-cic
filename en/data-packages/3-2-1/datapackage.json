@@ -20,6 +20,7 @@
             "type": "string",
             "constraints": {
               "enum": [
+                "Canada (excluding territories)",
                 "Newfoundland and Labrador",
                 "Prince Edward Island",
                 "Nova Scotia",
@@ -30,138 +31,41 @@
                 "Saskatchewan",
                 "Alberta",
                 "British Columbia",
-                "Yukon",
-                "Northwest Territories",
-                "Nunavut",
                 ""
               ]
             },
             "title": "Geography"
           },
           {
-            "name": "Sex at birth",
+            "name": "Income and education",
             "type": "string",
             "constraints": {
               "enum": [
-                "Male",
-                "Female",
+                "Household income, first quintile",
+                "Household income, second quintile",
+                "Household income, third quintile",
+                "Household income, fourth quintile",
+                "Household income, fifth quintile",
+                "Highest level of parental education, high school diploma or less",
+                "Highest level of parental education, certificate/diploma (trades, college/non-university and university)",
+                "Highest level of parental education, bachelor's degree or higher",
                 ""
               ]
             },
-            "title": "Sex at birth"
+            "title": "Income and education"
           },
           {
-            "name": "Gender",
+            "name": "Sex",
             "type": "string",
             "constraints": {
               "enum": [
-                "Male",
-                "Female",
+                "Males",
+                "Females",
+                "Both sexes",
                 ""
               ]
             },
-            "title": "Gender"
-          },
-          {
-            "name": "Indigenous status",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Indigenous identity",
-                "Non-Indigenous identity",
-                ""
-              ]
-            },
-            "title": "Indigenous status"
-          },
-          {
-            "name": "Visible minority",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "South Asian",
-                "Chinese",
-                "Black",
-                "Filipino",
-                "Arab",
-                "Latin American",
-                "Not a visible minority",
-                ""
-              ]
-            },
-            "title": "Visible minority"
-          },
-          {
-            "name": "Immigration status",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Non-immigrant",
-                "Immigrant",
-                ""
-              ]
-            },
-            "title": "Immigration status"
-          },
-          {
-            "name": "Education level of parent or legal guardian",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Less than high school diploma or its equivalent",
-                "High school diploma or a high school equivalency certificate",
-                "Trades certificate or diploma",
-                "College/CEGEP/other non-university",
-                "University certificate or diploma below the bachelor",
-                "Bachelor's degree (e.g. B.A., B.Sc., LL.B.)",
-                "University certificate, diploma, degree above the BA",
-                ""
-              ]
-            },
-            "title": "Education level of parent or legal guardian"
-          },
-          {
-            "name": "Education level of parent's or legal guardian's spouse",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Less than high school diploma or its equivalent",
-                "High school diploma or a high school equivalency certificate",
-                "Trades certificate or diploma",
-                "College/CEGEP/other non-university",
-                "University certificate or diploma below the bachelor",
-                "Bachelor's degree (e.g. B.A., B.Sc., LL.B.)",
-                "University certificate, diploma, degree above the BA",
-                ""
-              ]
-            },
-            "title": "Education level of parent's or legal guardian's spouse"
-          },
-          {
-            "name": "Labour market status of parent or legal guardian",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Worked at a job or business",
-                "Had a job but did not work (absent)",
-                "Did not have a job",
-                ""
-              ]
-            },
-            "title": "Labour market status of parent or legal guardian"
-          },
-          {
-            "name": "Labour market status of parent's or legal guardian's spouse",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Worked at a job or business",
-                "Had a job but did not work (absent)",
-                "Did not have a job",
-                ""
-              ]
-            },
-            "title": "Labour market status of parent's or legal guardian's spouse"
+            "title": "Sex"
           },
           {
             "name": "GeoCode",
@@ -179,5 +83,5 @@
   ],
   "profile": "data-package",
   "name": "3-2-1",
-  "title": "Percentage of youth (aged 12 to 17) who have used an e-cigarette in the past 30 days"
+  "title": "Percentage of youth (aged 12 to 17) who have used an e-cigarette or vaping device in the past 30 days"
 }

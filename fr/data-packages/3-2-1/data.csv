@@ -1,50 +1,309 @@
-Year,Géographie,Sexe à la naissance,Genre,Statut d'autochtone,Minorité visible,Statut d'immigration,Niveau d'éducation du parent ou du tuteur légal,Niveau d'éducation du conjoint du parent ou du tuteur légal,Statut du parent ou du tuteur légal sur le marché du travail,Statut du conjoint du parent ou du tuteur légal sur le marché du travail,GeoCode,Value
-2019,,,,,,,,,,,,13.2
-2019,Terre-Neuve-et-Labrador,,,,,,,,,,10,15.6
-2019,Île-du-Prince-Édouard,,,,,,,,,,11,16.3
-2019,Nouvelle-Écosse,,,,,,,,,,12,19.3
-2019,Nouveau-Brunswick,,,,,,,,,,13,16.3
-2019,Québec,,,,,,,,,,24,16.5
-2019,Ontario,,,,,,,,,,35,11.1
-2019,Manitoba,,,,,,,,,,46,10.7
-2019,Saskatchewan,,,,,,,,,,47,17.5
-2019,Alberta,,,,,,,,,,48,12.6
-2019,Colombie-Britannique,,,,,,,,,,59,12.4
-2019,Yukon,,,,,,,,,,60,15.9
-2019,Territoires du Nord-Ouest,,,,,,,,,,61,6.8
-2019,Nunavut,,,,,,,,,,62,14.8
-2019,,Homme,,,,,,,,,,14.4
-2019,,Femme,,,,,,,,,,12.0
-2019,,,Homme,,,,,,,,,14.2
-2019,,,Femme,,,,,,,,,11.9
-2019,,,,Identité autochtone,,,,,,,,18.7
-2019,,,,Identité non autochtone,,,,,,,,12.9
-2019,,,,,Sud-Asiatique,,,,,,,3.0
-2019,,,,,Chinois,,,,,,,3.4
-2019,,,,,Noir,,,,,,,4.5
-2019,,,,,Philippin,,,,,,,7.4
-2019,,,,,Arabe,,,,,,,6.7
-2019,,,,,Latino-Américain,,,,,,,9.9
-2019,,,,,Pas une minorité visible,,,,,,,16.7
-2019,,,,,,Personne non immigrante,,,,,,14.7
-2019,,,,,,Personne immigrante,,,,,,4.9
-2019,,,,,,,Moins d'un diplôme d'études secondaires ou son équivalent,,,,,13.6
-2019,,,,,,,Diplôme de fin d'études secondaires ou certificat d'équivalence de fin d'études secondaires,,,,,12.8
-2019,,,,,,,Certificat ou diplôme professionnel,,,,,19.3
-2019,,,,,,,Collège/CÉGEP/autre établissement non universitaire,,,,,15.4
-2019,,,,,,,Certificat ou diplôme universitaire inférieur au baccalauréat,,,,,10.7
-2019,,,,,,,"Baccalauréat (ex. B.A., B.Sc., LL.B.)",,,,,11.4
-2019,,,,,,,"Certificat universitaire, diplôme, grade supérieur au baccalauréat (BA)",,,,,9.5
-2019,,,,,,,,Moins d'un diplôme d'études secondaires ou son équivalent,,,,14.1
-2019,,,,,,,,Diplôme de fin d'études secondaires ou certificat d'équivalence de fin d'études secondaires,,,,14.0
-2019,,,,,,,,Certificat ou diplôme professionnel,,,,14.7
-2019,,,,,,,,Collège/CÉGEP/autre établissement non universitaire,,,,13.0
-2019,,,,,,,,Certificat ou diplôme universitaire inférieur au baccalauréat,,,,13.2
-2019,,,,,,,,"Baccalauréat (ex. B.A., B.Sc., LL.B.)",,,,9.8
-2019,,,,,,,,"Certificat universitaire, diplôme, grade supérieur au baccalauréat (BA)",,,,8.0
-2019,,,,,,,,,A travaillé dans un emploi ou une entreprise,,,14.0
-2019,,,,,,,,,A eu un emploi mais n'a pas travaillé (absent),,,11.2
-2019,,,,,,,,,N'a pas eu d'emploi,,,9.3
-2019,,,,,,,,,,A travaillé dans un emploi ou une entreprise,,12.2
-2019,,,,,,,,,,A eu un emploi mais n'a pas travaillé (absent),,14.1
-2019,,,,,,,,,,N'a pas eu d'emploi,,10.0
+Year,Géographie,Revenu et scolarité,Sexe,GeoCode,Value
+2019,,,,,13.2
+2023,,,,,7.2
+2024,,,,,5.8
+2025,,,,,5.3
+2019,Canada (sans les territoires),,Hommes,,14.3
+2019,Canada (sans les territoires),,Femmes,,12.0
+2019,Terre-Neuve-et-Labrador,,Les deux sexes,10,15.6
+2019,Terre-Neuve-et-Labrador,,Hommes,10,17.6
+2019,Terre-Neuve-et-Labrador,,Femmes,10,13.5
+2019,Île-du-Prince-Édouard,,Les deux sexes,11,16.3
+2019,Île-du-Prince-Édouard,,Hommes,11,17.5
+2019,Île-du-Prince-Édouard,,Femmes,11,15.1
+2019,Nouvelle-Écosse,,Les deux sexes,12,19.3
+2019,Nouvelle-Écosse,,Hommes,12,24.7
+2019,Nouvelle-Écosse,,Femmes,12,13.5
+2019,Nouveau-Brunswick,,Les deux sexes,13,16.3
+2019,Nouveau-Brunswick,,Hommes,13,19.4
+2019,Nouveau-Brunswick,,Femmes,13,12.9
+2019,Québec,,Les deux sexes,24,16.5
+2019,Québec,,Hommes,24,18.2
+2019,Québec,,Femmes,24,14.7
+2019,Ontario,,Les deux sexes,35,11.1
+2019,Ontario,,Hommes,35,12.2
+2019,Ontario,,Femmes,35,10.0
+2019,Manitoba,,Les deux sexes,46,10.7
+2019,Manitoba,,Hommes,46,10.1
+2019,Manitoba,,Femmes,46,11.3
+2019,Saskatchewan,,Les deux sexes,47,17.5
+2019,Saskatchewan,,Hommes,47,19.7
+2019,Saskatchewan,,Femmes,47,15.2
+2019,Alberta,,Les deux sexes,48,12.6
+2019,Alberta,,Hommes,48,12.3
+2019,Alberta,,Femmes,48,13.0
+2019,Colombie-Britannique,,Les deux sexes,59,12.4
+2019,Colombie-Britannique,,Hommes,59,13.3
+2019,Colombie-Britannique,,Femmes,59,11.5
+2023,Canada (sans les territoires),,Hommes,,6.1
+2023,Canada (sans les territoires),,Femmes,,8.3
+2023,Terre-Neuve-et-Labrador,,Les deux sexes,10,8.3
+2023,Terre-Neuve-et-Labrador,,Hommes,10,7.2
+2023,Terre-Neuve-et-Labrador,,Femmes,10,9.5
+2023,Île-du-Prince-Édouard,,Les deux sexes,11,10.6
+2023,Île-du-Prince-Édouard,,Femmes,11,10.5
+2023,Nouvelle-Écosse,,Les deux sexes,12,8.6
+2023,Nouvelle-Écosse,,Hommes,12,7.4
+2023,Nouvelle-Écosse,,Femmes,12,10.0
+2023,Nouveau-Brunswick,,Les deux sexes,13,7.0
+2023,Nouveau-Brunswick,,Hommes,13,5.3
+2023,Nouveau-Brunswick,,Femmes,13,8.8
+2023,Québec,,Les deux sexes,24,10.8
+2023,Québec,,Hommes,24,10.2
+2023,Québec,,Femmes,24,11.5
+2023,Ontario,,Les deux sexes,35,4.9
+2023,Ontario,,Hommes,35,4.1
+2023,Ontario,,Femmes,35,5.8
+2023,Manitoba,,Les deux sexes,46,6.8
+2023,Manitoba,,Hommes,46,6.4
+2023,Manitoba,,Femmes,46,7.3
+2023,Saskatchewan,,Les deux sexes,47,9.3
+2023,Saskatchewan,,Hommes,47,7.5
+2023,Saskatchewan,,Femmes,47,11.2
+2023,Alberta,,Les deux sexes,48,7.0
+2023,Alberta,,Hommes,48,5.8
+2023,Alberta,,Femmes,48,8.4
+2023,Colombie-Britannique,,Les deux sexes,59,7.0
+2023,Colombie-Britannique,,Hommes,59,5.1
+2023,Colombie-Britannique,,Femmes,59,9.0
+2024,Canada (sans les territoires),,Hommes,,4.8
+2024,Canada (sans les territoires),,Femmes,,6.9
+2024,Terre-Neuve-et-Labrador,,Les deux sexes,10,5.2
+2024,Terre-Neuve-et-Labrador,,Femmes,10,7.9
+2024,Île-du-Prince-Édouard,,Les deux sexes,11,6.0
+2024,Nouvelle-Écosse,,Les deux sexes,12,6.3
+2024,Nouveau-Brunswick,,Les deux sexes,13,7.2
+2024,Nouveau-Brunswick,,Femmes,13,9.9
+2024,Québec,,Les deux sexes,24,9.3
+2024,Québec,,Hommes,24,8.1
+2024,Québec,,Femmes,24,10.4
+2024,Ontario,,Les deux sexes,35,4.5
+2024,Ontario,,Hommes,35,4.3
+2024,Ontario,,Femmes,35,4.7
+2024,Manitoba,,Les deux sexes,46,4.0
+2024,Saskatchewan,,Les deux sexes,47,7.2
+2024,Saskatchewan,,Hommes,47,7.2
+2024,Saskatchewan,,Femmes,47,7.2
+2024,Alberta,,Les deux sexes,48,4.7
+2024,Alberta,,Femmes,48,7.4
+2024,Colombie-Britannique,,Les deux sexes,59,4.9
+2024,Colombie-Britannique,,Femmes,59,6.7
+2025,Canada (sans les territoires),,Hommes,,4.7
+2025,Canada (sans les territoires),,Femmes,,5.9
+2025,Terre-Neuve-et-Labrador,,Les deux sexes,10,6.7
+2025,Terre-Neuve-et-Labrador,,Femmes,10,7.9
+2025,Île-du-Prince-Édouard,,Les deux sexes,11,4.5
+2025,Nouvelle-Écosse,,Les deux sexes,12,7.6
+2025,Nouvelle-Écosse,,Femmes,12,10.4
+2025,Nouveau-Brunswick,,Les deux sexes,13,9.5
+2025,Nouveau-Brunswick,,Femmes,13,13.0
+2025,Québec,,Les deux sexes,24,8.7
+2025,Québec,,Hommes,24,8.9
+2025,Québec,,Femmes,24,8.6
+2025,Ontario,,Les deux sexes,35,3.2
+2025,Ontario,,Hommes,35,2.9
+2025,Ontario,,Femmes,35,3.6
+2025,Saskatchewan,,Les deux sexes,47,5.8
+2025,Saskatchewan,,Femmes,47,8.4
+2025,Alberta,,Les deux sexes,48,4.6
+2025,Alberta,,Hommes,48,4.1
+2025,Alberta,,Femmes,48,5.0
+2025,Colombie-Britannique,,Les deux sexes,59,5.9
+2025,Colombie-Britannique,,Hommes,59,4.7
+2025,Colombie-Britannique,,Femmes,59,7.1
+2019,Canada (sans les territoires),"Revenu du ménage, premier quintile",,,10.1
+2019,Canada (sans les territoires),"Revenu du ménage, deuxième quintile",,,11.6
+2019,Canada (sans les territoires),"Revenu du ménage, troisième quintile",,,13.4
+2019,Canada (sans les territoires),"Revenu du ménage, quatrième quintile",,,14.6
+2019,Canada (sans les territoires),"Revenu du ménage, cinquième quintile",,,15.5
+2019,Canada (sans les territoires),"Niveau de scolarité parental le plus élevé, diplôme d’études secondaires ou moins",,,12.5
+2019,Canada (sans les territoires),"Niveau de scolarité parental le plus élevé, certificat/diplôme (métiers, collégial/non-universitaire et universitaire)",,,16.0
+2019,Canada (sans les territoires),"Niveau de scolarité parental le plus élevé, baccalauréat ou niveau supérieur",,,10.7
+2019,Terre-Neuve-et-Labrador,"Revenu du ménage, premier quintile",,10,20.2
+2019,Terre-Neuve-et-Labrador,"Revenu du ménage, deuxième quintile",,10,18.3
+2019,Terre-Neuve-et-Labrador,"Revenu du ménage, quatrième quintile",,10,15.0
+2019,Terre-Neuve-et-Labrador,"Revenu du ménage, cinquième quintile",,10,12.4
+2019,Terre-Neuve-et-Labrador,"Niveau de scolarité parental le plus élevé, certificat/diplôme (métiers, collégial/non-universitaire et universitaire)",,10,16.2
+2019,Terre-Neuve-et-Labrador,"Niveau de scolarité parental le plus élevé, baccalauréat ou niveau supérieur",,10,14.3
+2019,Île-du-Prince-Édouard,"Revenu du ménage, deuxième quintile",,11,19.9
+2019,Île-du-Prince-Édouard,"Revenu du ménage, troisième quintile",,11,15.0
+2019,Île-du-Prince-Édouard,"Revenu du ménage, quatrième quintile",,11,19.2
+2019,Île-du-Prince-Édouard,"Revenu du ménage, cinquième quintile",,11,17.0
+2019,Île-du-Prince-Édouard,"Niveau de scolarité parental le plus élevé, diplôme d’études secondaires ou moins",,11,21.9
+2019,Île-du-Prince-Édouard,"Niveau de scolarité parental le plus élevé, certificat/diplôme (métiers, collégial/non-universitaire et universitaire)",,11,16.4
+2019,Île-du-Prince-Édouard,"Niveau de scolarité parental le plus élevé, baccalauréat ou niveau supérieur",,11,13.9
+2019,Nouvelle-Écosse,"Revenu du ménage, premier quintile",,12,23.5
+2019,Nouvelle-Écosse,"Revenu du ménage, deuxième quintile",,12,21.3
+2019,Nouvelle-Écosse,"Revenu du ménage, troisième quintile",,12,11.4
+2019,Nouvelle-Écosse,"Revenu du ménage, quatrième quintile",,12,18.5
+2019,Nouvelle-Écosse,"Revenu du ménage, cinquième quintile",,12,21.7
+2019,Nouvelle-Écosse,"Niveau de scolarité parental le plus élevé, diplôme d’études secondaires ou moins",,12,26.6
+2019,Nouvelle-Écosse,"Niveau de scolarité parental le plus élevé, certificat/diplôme (métiers, collégial/non-universitaire et universitaire)",,12,19.0
+2019,Nouvelle-Écosse,"Niveau de scolarité parental le plus élevé, baccalauréat ou niveau supérieur",,12,16.1
+2019,Nouveau-Brunswick,"Revenu du ménage, premier quintile",,13,16.0
+2019,Nouveau-Brunswick,"Revenu du ménage, deuxième quintile",,13,20.8
+2019,Nouveau-Brunswick,"Revenu du ménage, troisième quintile",,13,18.7
+2019,Nouveau-Brunswick,"Revenu du ménage, quatrième quintile",,13,16.4
+2019,Nouveau-Brunswick,"Niveau de scolarité parental le plus élevé, diplôme d’études secondaires ou moins",,13,20.9
+2019,Nouveau-Brunswick,"Niveau de scolarité parental le plus élevé, certificat/diplôme (métiers, collégial/non-universitaire et universitaire)",,13,20.7
+2019,Nouveau-Brunswick,"Niveau de scolarité parental le plus élevé, baccalauréat ou niveau supérieur",,13,10.1
+2019,Québec,"Revenu du ménage, premier quintile",,24,10.9
+2019,Québec,"Revenu du ménage, deuxième quintile",,24,14.1
+2019,Québec,"Revenu du ménage, troisième quintile",,24,17.8
+2019,Québec,"Revenu du ménage, quatrième quintile",,24,18.2
+2019,Québec,"Revenu du ménage, cinquième quintile",,24,20.1
+2019,Québec,"Niveau de scolarité parental le plus élevé, diplôme d’études secondaires ou moins",,24,11.3
+2019,Québec,"Niveau de scolarité parental le plus élevé, certificat/diplôme (métiers, collégial/non-universitaire et universitaire)",,24,18.7
+2019,Québec,"Niveau de scolarité parental le plus élevé, baccalauréat ou niveau supérieur",,24,14.2
+2019,Ontario,"Revenu du ménage, premier quintile",,35,8.4
+2019,Ontario,"Revenu du ménage, deuxième quintile",,35,8.4
+2019,Ontario,"Revenu du ménage, troisième quintile",,35,13.0
+2019,Ontario,"Revenu du ménage, quatrième quintile",,35,12.3
+2019,Ontario,"Revenu du ménage, cinquième quintile",,35,12.9
+2019,Ontario,"Niveau de scolarité parental le plus élevé, diplôme d’études secondaires ou moins",,35,12.2
+2019,Ontario,"Niveau de scolarité parental le plus élevé, certificat/diplôme (métiers, collégial/non-universitaire et universitaire)",,35,13.4
+2019,Ontario,"Niveau de scolarité parental le plus élevé, baccalauréat ou niveau supérieur",,35,9.1
+2019,Manitoba,"Revenu du ménage, quatrième quintile",,46,17.7
+2019,Manitoba,"Revenu du ménage, cinquième quintile",,46,10.0
+2019,Manitoba,"Niveau de scolarité parental le plus élevé, certificat/diplôme (métiers, collégial/non-universitaire et universitaire)",,46,13.4
+2019,Manitoba,"Niveau de scolarité parental le plus élevé, baccalauréat ou niveau supérieur",,46,6.6
+2019,Saskatchewan,"Revenu du ménage, deuxième quintile",,47,21.3
+2019,Saskatchewan,"Revenu du ménage, troisième quintile",,47,16.3
+2019,Saskatchewan,"Revenu du ménage, quatrième quintile",,47,14.0
+2019,Saskatchewan,"Revenu du ménage, cinquième quintile",,47,24.5
+2019,Saskatchewan,"Niveau de scolarité parental le plus élevé, diplôme d’études secondaires ou moins",,47,15.9
+2019,Saskatchewan,"Niveau de scolarité parental le plus élevé, certificat/diplôme (métiers, collégial/non-universitaire et universitaire)",,47,18.4
+2019,Saskatchewan,"Niveau de scolarité parental le plus élevé, baccalauréat ou niveau supérieur",,47,17.4
+2019,Alberta,"Revenu du ménage, premier quintile",,48,12.3
+2019,Alberta,"Revenu du ménage, deuxième quintile",,48,11.8
+2019,Alberta,"Revenu du ménage, troisième quintile",,48,9.3
+2019,Alberta,"Revenu du ménage, quatrième quintile",,48,12.3
+2019,Alberta,"Revenu du ménage, cinquième quintile",,48,15.8
+2019,Alberta,"Niveau de scolarité parental le plus élevé, diplôme d’études secondaires ou moins",,48,13.6
+2019,Alberta,"Niveau de scolarité parental le plus élevé, certificat/diplôme (métiers, collégial/non-universitaire et universitaire)",,48,17.3
+2019,Alberta,"Niveau de scolarité parental le plus élevé, baccalauréat ou niveau supérieur",,48,8.3
+2019,Colombie-Britannique,"Revenu du ménage, premier quintile",,59,9.3
+2019,Colombie-Britannique,"Revenu du ménage, deuxième quintile",,59,11.8
+2019,Colombie-Britannique,"Revenu du ménage, troisième quintile",,59,9.7
+2019,Colombie-Britannique,"Revenu du ménage, quatrième quintile",,59,15.4
+2019,Colombie-Britannique,"Revenu du ménage, cinquième quintile",,59,15.9
+2019,Colombie-Britannique,"Niveau de scolarité parental le plus élevé, certificat/diplôme (métiers, collégial/non-universitaire et universitaire)",,59,16.0
+2019,Colombie-Britannique,"Niveau de scolarité parental le plus élevé, baccalauréat ou niveau supérieur",,59,11.0
+2023,Canada (sans les territoires),"Revenu du ménage, premier quintile",,,7.4
+2023,Canada (sans les territoires),"Revenu du ménage, deuxième quintile",,,6.9
+2023,Canada (sans les territoires),"Revenu du ménage, troisième quintile",,,6.9
+2023,Canada (sans les territoires),"Revenu du ménage, quatrième quintile",,,7.1
+2023,Canada (sans les territoires),"Revenu du ménage, cinquième quintile",,,7.5
+2023,Canada (sans les territoires),"Niveau de scolarité parental le plus élevé, diplôme d’études secondaires ou moins",,,10.9
+2023,Canada (sans les territoires),"Niveau de scolarité parental le plus élevé, certificat/diplôme (métiers, collégial/non-universitaire et universitaire)",,,9.7
+2023,Canada (sans les territoires),"Niveau de scolarité parental le plus élevé, baccalauréat ou niveau supérieur",,,5.0
+2023,Terre-Neuve-et-Labrador,"Revenu du ménage, premier quintile",,10,17.8
+2023,Terre-Neuve-et-Labrador,"Revenu du ménage, cinquième quintile",,10,11.4
+2023,Terre-Neuve-et-Labrador,"Niveau de scolarité parental le plus élevé, certificat/diplôme (métiers, collégial/non-universitaire et universitaire)",,10,9.0
+2023,Terre-Neuve-et-Labrador,"Niveau de scolarité parental le plus élevé, baccalauréat ou niveau supérieur",,10,6.0
+2023,Nouvelle-Écosse,"Revenu du ménage, premier quintile",,12,8.7
+2023,Nouvelle-Écosse,"Revenu du ménage, deuxième quintile",,12,9.3
+2023,Nouvelle-Écosse,"Revenu du ménage, troisième quintile",,12,8.1
+2023,Nouvelle-Écosse,"Revenu du ménage, quatrième quintile",,12,8.5
+2023,Nouvelle-Écosse,"Revenu du ménage, cinquième quintile",,12,8.6
+2023,Nouvelle-Écosse,"Niveau de scolarité parental le plus élevé, diplôme d’études secondaires ou moins",,12,11.4
+2023,Nouvelle-Écosse,"Niveau de scolarité parental le plus élevé, certificat/diplôme (métiers, collégial/non-universitaire et universitaire)",,12,12.1
+2023,Nouvelle-Écosse,"Niveau de scolarité parental le plus élevé, baccalauréat ou niveau supérieur",,12,6.3
+2023,Nouveau-Brunswick,"Revenu du ménage, premier quintile",,13,9.9
+2023,Nouveau-Brunswick,"Revenu du ménage, quatrième quintile",,13,7.3
+2023,Nouveau-Brunswick,"Revenu du ménage, cinquième quintile",,13,6.9
+2023,Nouveau-Brunswick,"Niveau de scolarité parental le plus élevé, diplôme d’études secondaires ou moins",,13,10.5
+2023,Nouveau-Brunswick,"Niveau de scolarité parental le plus élevé, certificat/diplôme (métiers, collégial/non-universitaire et universitaire)",,13,8.4
+2023,Nouveau-Brunswick,"Niveau de scolarité parental le plus élevé, baccalauréat ou niveau supérieur",,13,5.6
+2023,Québec,"Revenu du ménage, premier quintile",,24,11.1
+2023,Québec,"Revenu du ménage, deuxième quintile",,24,13.2
+2023,Québec,"Revenu du ménage, troisième quintile",,24,9.1
+2023,Québec,"Revenu du ménage, quatrième quintile",,24,9.5
+2023,Québec,"Revenu du ménage, cinquième quintile",,24,11.9
+2023,Québec,"Niveau de scolarité parental le plus élevé, diplôme d’études secondaires ou moins",,24,16.1
+2023,Québec,"Niveau de scolarité parental le plus élevé, certificat/diplôme (métiers, collégial/non-universitaire et universitaire)",,24,12.7
+2023,Québec,"Niveau de scolarité parental le plus élevé, baccalauréat ou niveau supérieur",,24,8.7
+2023,Ontario,"Revenu du ménage, premier quintile",,35,5.2
+2023,Ontario,"Revenu du ménage, deuxième quintile",,35,4.5
+2023,Ontario,"Revenu du ménage, troisième quintile",,35,5.4
+2023,Ontario,"Revenu du ménage, quatrième quintile",,35,5.0
+2023,Ontario,"Revenu du ménage, cinquième quintile",,35,4.7
+2023,Ontario,"Niveau de scolarité parental le plus élevé, diplôme d’études secondaires ou moins",,35,8.4
+2023,Ontario,"Niveau de scolarité parental le plus élevé, certificat/diplôme (métiers, collégial/non-universitaire et universitaire)",,35,7.4
+2023,Ontario,"Niveau de scolarité parental le plus élevé, baccalauréat ou niveau supérieur",,35,3.2
+2023,Manitoba,"Revenu du ménage, deuxième quintile",,46,6.9
+2023,Manitoba,"Revenu du ménage, troisième quintile",,46,6.8
+2023,Manitoba,"Revenu du ménage, quatrième quintile",,46,5.8
+2023,Manitoba,"Revenu du ménage, cinquième quintile",,46,8.8
+2023,Manitoba,"Niveau de scolarité parental le plus élevé, diplôme d’études secondaires ou moins",,46,6.8
+2023,Manitoba,"Niveau de scolarité parental le plus élevé, certificat/diplôme (métiers, collégial/non-universitaire et universitaire)",,46,7.9
+2023,Manitoba,"Niveau de scolarité parental le plus élevé, baccalauréat ou niveau supérieur",,46,6.1
+2023,Saskatchewan,"Revenu du ménage, premier quintile",,47,6.3
+2023,Saskatchewan,"Revenu du ménage, deuxième quintile",,47,9.1
+2023,Saskatchewan,"Revenu du ménage, troisième quintile",,47,8.0
+2023,Saskatchewan,"Revenu du ménage, quatrième quintile",,47,11.3
+2023,Saskatchewan,"Revenu du ménage, cinquième quintile",,47,10.7
+2023,Saskatchewan,"Niveau de scolarité parental le plus élevé, diplôme d’études secondaires ou moins",,47,10.0
+2023,Saskatchewan,"Niveau de scolarité parental le plus élevé, certificat/diplôme (métiers, collégial/non-universitaire et universitaire)",,47,11.2
+2023,Saskatchewan,"Niveau de scolarité parental le plus élevé, baccalauréat ou niveau supérieur",,47,6.9
+2023,Alberta,"Revenu du ménage, premier quintile",,48,8.6
+2023,Alberta,"Revenu du ménage, deuxième quintile",,48,5.4
+2023,Alberta,"Revenu du ménage, troisième quintile",,48,6.6
+2023,Alberta,"Revenu du ménage, quatrième quintile",,48,6.6
+2023,Alberta,"Revenu du ménage, cinquième quintile",,48,7.8
+2023,Alberta,"Niveau de scolarité parental le plus élevé, diplôme d’études secondaires ou moins",,48,13.8
+2023,Alberta,"Niveau de scolarité parental le plus élevé, certificat/diplôme (métiers, collégial/non-universitaire et universitaire)",,48,9.3
+2023,Alberta,"Niveau de scolarité parental le plus élevé, baccalauréat ou niveau supérieur",,48,4.0
+2023,Colombie-Britannique,"Revenu du ménage, premier quintile",,59,10.2
+2023,Colombie-Britannique,"Revenu du ménage, deuxième quintile",,59,3.3
+2023,Colombie-Britannique,"Revenu du ménage, troisième quintile",,59,7.5
+2023,Colombie-Britannique,"Revenu du ménage, quatrième quintile",,59,7.4
+2023,Colombie-Britannique,"Revenu du ménage, cinquième quintile",,59,6.6
+2023,Colombie-Britannique,"Niveau de scolarité parental le plus élevé, diplôme d’études secondaires ou moins",,59,9.5
+2023,Colombie-Britannique,"Niveau de scolarité parental le plus élevé, certificat/diplôme (métiers, collégial/non-universitaire et universitaire)",,59,10.3
+2023,Colombie-Britannique,"Niveau de scolarité parental le plus élevé, baccalauréat ou niveau supérieur",,59,4.8
+2024,Canada (sans les territoires),"Revenu du ménage, premier quintile",,,5.9
+2024,Canada (sans les territoires),"Revenu du ménage, deuxième quintile",,,4.1
+2024,Canada (sans les territoires),"Revenu du ménage, troisième quintile",,,5.6
+2024,Canada (sans les territoires),"Revenu du ménage, quatrième quintile",,,5.7
+2024,Canada (sans les territoires),"Revenu du ménage, cinquième quintile",,,7.4
+2024,Canada (sans les territoires),"Niveau de scolarité parental le plus élevé, diplôme d’études secondaires ou moins",,,8.5
+2024,Canada (sans les territoires),"Niveau de scolarité parental le plus élevé, certificat/diplôme (métiers, collégial/non-universitaire et universitaire)",,,8.1
+2024,Canada (sans les territoires),"Niveau de scolarité parental le plus élevé, baccalauréat ou niveau supérieur",,,4.1
+2024,Nouveau-Brunswick,"Niveau de scolarité parental le plus élevé, certificat/diplôme (métiers, collégial/non-universitaire et universitaire)",,13,15.8
+2024,Québec,"Revenu du ménage, troisième quintile",,24,10.9
+2024,Québec,"Revenu du ménage, quatrième quintile",,24,10.9
+2024,Québec,"Revenu du ménage, cinquième quintile",,24,10.8
+2024,Québec,"Niveau de scolarité parental le plus élevé, certificat/diplôme (métiers, collégial/non-universitaire et universitaire)",,24,10.8
+2024,Québec,"Niveau de scolarité parental le plus élevé, baccalauréat ou niveau supérieur",,24,7.6
+2024,Ontario,"Revenu du ménage, premier quintile",,35,5.0
+2024,Ontario,"Revenu du ménage, cinquième quintile",,35,7.5
+2024,Ontario,"Niveau de scolarité parental le plus élevé, diplôme d’études secondaires ou moins",,35,7.9
+2024,Ontario,"Niveau de scolarité parental le plus élevé, certificat/diplôme (métiers, collégial/non-universitaire et universitaire)",,35,6.8
+2024,Ontario,"Niveau de scolarité parental le plus élevé, baccalauréat ou niveau supérieur",,35,2.8
+2024,Saskatchewan,"Niveau de scolarité parental le plus élevé, certificat/diplôme (métiers, collégial/non-universitaire et universitaire)",,47,9.2
+2024,Alberta,"Niveau de scolarité parental le plus élevé, certificat/diplôme (métiers, collégial/non-universitaire et universitaire)",,48,7.9
+2024,Colombie-Britannique,"Niveau de scolarité parental le plus élevé, baccalauréat ou niveau supérieur",,59,5.4
+2025,Canada (sans les territoires),"Revenu du ménage, premier quintile",,,4.1
+2025,Canada (sans les territoires),"Revenu du ménage, deuxième quintile",,,6.2
+2025,Canada (sans les territoires),"Revenu du ménage, troisième quintile",,,5.7
+2025,Canada (sans les territoires),"Revenu du ménage, quatrième quintile",,,6.1
+2025,Canada (sans les territoires),"Revenu du ménage, cinquième quintile",,,4.5
+2025,Canada (sans les territoires),"Niveau de scolarité parental le plus élevé, diplôme d’études secondaires ou moins",,,7.1
+2025,Canada (sans les territoires),"Niveau de scolarité parental le plus élevé, certificat/diplôme (métiers, collégial/non-universitaire et universitaire)",,,7.5
+2025,Canada (sans les territoires),"Niveau de scolarité parental le plus élevé, baccalauréat ou niveau supérieur",,,3.8
+2025,Nouvelle-Écosse,"Niveau de scolarité parental le plus élevé, certificat/diplôme (métiers, collégial/non-universitaire et universitaire)",,12,14.1
+2025,Nouveau-Brunswick,"Niveau de scolarité parental le plus élevé, certificat/diplôme (métiers, collégial/non-universitaire et universitaire)",,13,13.1
+2025,Québec,"Revenu du ménage, deuxième quintile",,24,9.8
+2025,Québec,"Revenu du ménage, troisième quintile",,24,8.6
+2025,Québec,"Revenu du ménage, quatrième quintile",,24,11.3
+2025,Québec,"Revenu du ménage, cinquième quintile",,24,6.6
+2025,Québec,"Niveau de scolarité parental le plus élevé, certificat/diplôme (métiers, collégial/non-universitaire et universitaire)",,24,10.4
+2025,Québec,"Niveau de scolarité parental le plus élevé, baccalauréat ou niveau supérieur",,24,6.8
+2025,Ontario,"Revenu du ménage, deuxième quintile",,35,5.4
+2025,Ontario,"Revenu du ménage, cinquième quintile",,35,3.0
+2025,Ontario,"Niveau de scolarité parental le plus élevé, certificat/diplôme (métiers, collégial/non-universitaire et universitaire)",,35,4.6
+2025,Ontario,"Niveau de scolarité parental le plus élevé, baccalauréat ou niveau supérieur",,35,2.6
+2025,Alberta,"Niveau de scolarité parental le plus élevé, baccalauréat ou niveau supérieur",,48,4.8
+2025,Colombie-Britannique,"Niveau de scolarité parental le plus élevé, certificat/diplôme (métiers, collégial/non-universitaire et universitaire)",,59,10.5
+2025,Colombie-Britannique,"Niveau de scolarité parental le plus élevé, baccalauréat ou niveau supérieur",,59,3.4
