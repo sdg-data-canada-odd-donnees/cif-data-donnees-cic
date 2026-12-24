@@ -1,50 +1,309 @@
-Year,Geography,Sex at birth,Gender,Indigenous status,Visible minority,Immigration status,Education level of parent or legal guardian,Education level of parent's or legal guardian's spouse,Labour market status of parent or legal guardian,Labour market status of parent's or legal guardian's spouse,GeoCode,Value
-2019,,,,,,,,,,,,13.2
-2019,Newfoundland and Labrador,,,,,,,,,,10,15.6
-2019,Prince Edward Island,,,,,,,,,,11,16.3
-2019,Nova Scotia,,,,,,,,,,12,19.3
-2019,New Brunswick,,,,,,,,,,13,16.3
-2019,Quebec,,,,,,,,,,24,16.5
-2019,Ontario,,,,,,,,,,35,11.1
-2019,Manitoba,,,,,,,,,,46,10.7
-2019,Saskatchewan,,,,,,,,,,47,17.5
-2019,Alberta,,,,,,,,,,48,12.6
-2019,British Columbia,,,,,,,,,,59,12.4
-2019,Yukon,,,,,,,,,,60,15.9
-2019,Northwest Territories,,,,,,,,,,61,6.8
-2019,Nunavut,,,,,,,,,,62,14.8
-2019,,Male,,,,,,,,,,14.4
-2019,,Female,,,,,,,,,,12
-2019,,,Male,,,,,,,,,14.2
-2019,,,Female,,,,,,,,,11.9
-2019,,,,Indigenous identity,,,,,,,,18.7
-2019,,,,Non-Indigenous identity,,,,,,,,12.9
-2019,,,,,South Asian,,,,,,,3
-2019,,,,,Chinese,,,,,,,3.4
-2019,,,,,Black,,,,,,,4.5
-2019,,,,,Filipino,,,,,,,7.4
-2019,,,,,Arab,,,,,,,6.7
-2019,,,,,Latin American,,,,,,,9.9
-2019,,,,,Not a visible minority,,,,,,,16.7
-2019,,,,,,Non-immigrant,,,,,,14.7
-2019,,,,,,Immigrant,,,,,,4.9
-2019,,,,,,,"Less than high school diploma or its equivalent",,,,,13.6
-2019,,,,,,,"High school diploma or a high school equivalency certificate",,,,,12.8
-2019,,,,,,,Trades certificate or diploma,,,,,19.3
-2019,,,,,,,College/CEGEP/other non-university,,,,,15.4
-2019,,,,,,,University certificate or diploma below the bachelor,,,,,10.7
-2019,,,,,,,"Bachelor's degree (e.g. B.A., B.Sc., LL.B.)",,,,,11.4
-2019,,,,,,,"University certificate, diploma, degree above the BA",,,,,9.5
-2019,,,,,,,,"Less than high school diploma or its equivalent",,,,14.1
-2019,,,,,,,,"High school diploma or a high school equivalency certificate",,,,14
-2019,,,,,,,,Trades certificate or diploma,,,,14.7
-2019,,,,,,,,College/CEGEP/other non-university,,,,13
-2019,,,,,,,,University certificate or diploma below the bachelor,,,,13.2
-2019,,,,,,,,"Bachelor's degree (e.g. B.A., B.Sc., LL.B.)",,,,9.8
-2019,,,,,,,,"University certificate, diploma, degree above the BA",,,,8
-2019,,,,,,,,,Worked at a job or business,,,14
-2019,,,,,,,,,Had a job but did not work (absent),,,11.2
-2019,,,,,,,,,Did not have a job,,,9.3
-2019,,,,,,,,,,Worked at a job or business,,12.2
-2019,,,,,,,,,,Had a job but did not work (absent),,14.1
-2019,,,,,,,,,,Did not have a job,,10
+"Year","Geography","Income and education","Sex","GeoCode","Value"
+"2019","","","",,13.2
+"2023","","","",,7.2
+"2024","","","",,5.8
+"2025","","","",,5.3
+"2019","Canada (excluding territories)","","Males",,14.3
+"2019","Canada (excluding territories)","","Females",,12
+"2019","Newfoundland and Labrador","","Both sexes","10",15.6
+"2019","Newfoundland and Labrador","","Males","10",17.6
+"2019","Newfoundland and Labrador","","Females","10",13.5
+"2019","Prince Edward Island","","Both sexes","11",16.3
+"2019","Prince Edward Island","","Males","11",17.5
+"2019","Prince Edward Island","","Females","11",15.1
+"2019","Nova Scotia","","Both sexes","12",19.3
+"2019","Nova Scotia","","Males","12",24.7
+"2019","Nova Scotia","","Females","12",13.5
+"2019","New Brunswick","","Both sexes","13",16.3
+"2019","New Brunswick","","Males","13",19.4
+"2019","New Brunswick","","Females","13",12.9
+"2019","Quebec","","Both sexes","24",16.5
+"2019","Quebec","","Males","24",18.2
+"2019","Quebec","","Females","24",14.7
+"2019","Ontario","","Both sexes","35",11.1
+"2019","Ontario","","Males","35",12.2
+"2019","Ontario","","Females","35",10
+"2019","Manitoba","","Both sexes","46",10.7
+"2019","Manitoba","","Males","46",10.1
+"2019","Manitoba","","Females","46",11.3
+"2019","Saskatchewan","","Both sexes","47",17.5
+"2019","Saskatchewan","","Males","47",19.7
+"2019","Saskatchewan","","Females","47",15.2
+"2019","Alberta","","Both sexes","48",12.6
+"2019","Alberta","","Males","48",12.3
+"2019","Alberta","","Females","48",13
+"2019","British Columbia","","Both sexes","59",12.4
+"2019","British Columbia","","Males","59",13.3
+"2019","British Columbia","","Females","59",11.5
+"2023","Canada (excluding territories)","","Males",,6.1
+"2023","Canada (excluding territories)","","Females",,8.3
+"2023","Newfoundland and Labrador","","Both sexes","10",8.3
+"2023","Newfoundland and Labrador","","Males","10",7.2
+"2023","Newfoundland and Labrador","","Females","10",9.5
+"2023","Prince Edward Island","","Both sexes","11",10.6
+"2023","Prince Edward Island","","Females","11",10.5
+"2023","Nova Scotia","","Both sexes","12",8.6
+"2023","Nova Scotia","","Males","12",7.4
+"2023","Nova Scotia","","Females","12",10
+"2023","New Brunswick","","Both sexes","13",7
+"2023","New Brunswick","","Males","13",5.3
+"2023","New Brunswick","","Females","13",8.8
+"2023","Quebec","","Both sexes","24",10.8
+"2023","Quebec","","Males","24",10.2
+"2023","Quebec","","Females","24",11.5
+"2023","Ontario","","Both sexes","35",4.9
+"2023","Ontario","","Males","35",4.1
+"2023","Ontario","","Females","35",5.8
+"2023","Manitoba","","Both sexes","46",6.8
+"2023","Manitoba","","Males","46",6.4
+"2023","Manitoba","","Females","46",7.3
+"2023","Saskatchewan","","Both sexes","47",9.3
+"2023","Saskatchewan","","Males","47",7.5
+"2023","Saskatchewan","","Females","47",11.2
+"2023","Alberta","","Both sexes","48",7
+"2023","Alberta","","Males","48",5.8
+"2023","Alberta","","Females","48",8.4
+"2023","British Columbia","","Both sexes","59",7
+"2023","British Columbia","","Males","59",5.1
+"2023","British Columbia","","Females","59",9
+"2024","Canada (excluding territories)","","Males",,4.8
+"2024","Canada (excluding territories)","","Females",,6.9
+"2024","Newfoundland and Labrador","","Both sexes","10",5.2
+"2024","Newfoundland and Labrador","","Females","10",7.9
+"2024","Prince Edward Island","","Both sexes","11",6
+"2024","Nova Scotia","","Both sexes","12",6.3
+"2024","New Brunswick","","Both sexes","13",7.2
+"2024","New Brunswick","","Females","13",9.9
+"2024","Quebec","","Both sexes","24",9.3
+"2024","Quebec","","Males","24",8.1
+"2024","Quebec","","Females","24",10.4
+"2024","Ontario","","Both sexes","35",4.5
+"2024","Ontario","","Males","35",4.3
+"2024","Ontario","","Females","35",4.7
+"2024","Manitoba","","Both sexes","46",4
+"2024","Saskatchewan","","Both sexes","47",7.2
+"2024","Saskatchewan","","Males","47",7.2
+"2024","Saskatchewan","","Females","47",7.2
+"2024","Alberta","","Both sexes","48",4.7
+"2024","Alberta","","Females","48",7.4
+"2024","British Columbia","","Both sexes","59",4.9
+"2024","British Columbia","","Females","59",6.7
+"2025","Canada (excluding territories)","","Males",,4.7
+"2025","Canada (excluding territories)","","Females",,5.9
+"2025","Newfoundland and Labrador","","Both sexes","10",6.7
+"2025","Newfoundland and Labrador","","Females","10",7.9
+"2025","Prince Edward Island","","Both sexes","11",4.5
+"2025","Nova Scotia","","Both sexes","12",7.6
+"2025","Nova Scotia","","Females","12",10.4
+"2025","New Brunswick","","Both sexes","13",9.5
+"2025","New Brunswick","","Females","13",13
+"2025","Quebec","","Both sexes","24",8.7
+"2025","Quebec","","Males","24",8.9
+"2025","Quebec","","Females","24",8.6
+"2025","Ontario","","Both sexes","35",3.2
+"2025","Ontario","","Males","35",2.9
+"2025","Ontario","","Females","35",3.6
+"2025","Saskatchewan","","Both sexes","47",5.8
+"2025","Saskatchewan","","Females","47",8.4
+"2025","Alberta","","Both sexes","48",4.6
+"2025","Alberta","","Males","48",4.1
+"2025","Alberta","","Females","48",5
+"2025","British Columbia","","Both sexes","59",5.9
+"2025","British Columbia","","Males","59",4.7
+"2025","British Columbia","","Females","59",7.1
+"2019","Canada (excluding territories)","Household income, first quintile","",,10.1
+"2019","Canada (excluding territories)","Household income, second quintile","",,11.6
+"2019","Canada (excluding territories)","Household income, third quintile","",,13.4
+"2019","Canada (excluding territories)","Household income, fourth quintile","",,14.6
+"2019","Canada (excluding territories)","Household income, fifth quintile","",,15.5
+"2019","Canada (excluding territories)","Highest level of parental education, high school diploma or less","",,12.5
+"2019","Canada (excluding territories)","Highest level of parental education, certificate/diploma (trades, college/non-university and university)","",,16
+"2019","Canada (excluding territories)","Highest level of parental education, bachelor's degree or higher","",,10.7
+"2019","Newfoundland and Labrador","Household income, first quintile","","10",20.2
+"2019","Newfoundland and Labrador","Household income, second quintile","","10",18.3
+"2019","Newfoundland and Labrador","Household income, fourth quintile","","10",15
+"2019","Newfoundland and Labrador","Household income, fifth quintile","","10",12.4
+"2019","Newfoundland and Labrador","Highest level of parental education, certificate/diploma (trades, college/non-university and university)","","10",16.2
+"2019","Newfoundland and Labrador","Highest level of parental education, bachelor's degree or higher","","10",14.3
+"2019","Prince Edward Island","Household income, second quintile","","11",19.9
+"2019","Prince Edward Island","Household income, third quintile","","11",15
+"2019","Prince Edward Island","Household income, fourth quintile","","11",19.2
+"2019","Prince Edward Island","Household income, fifth quintile","","11",17
+"2019","Prince Edward Island","Highest level of parental education, high school diploma or less","","11",21.9
+"2019","Prince Edward Island","Highest level of parental education, certificate/diploma (trades, college/non-university and university)","","11",16.4
+"2019","Prince Edward Island","Highest level of parental education, bachelor's degree or higher","","11",13.9
+"2019","Nova Scotia","Household income, first quintile","","12",23.5
+"2019","Nova Scotia","Household income, second quintile","","12",21.3
+"2019","Nova Scotia","Household income, third quintile","","12",11.4
+"2019","Nova Scotia","Household income, fourth quintile","","12",18.5
+"2019","Nova Scotia","Household income, fifth quintile","","12",21.7
+"2019","Nova Scotia","Highest level of parental education, high school diploma or less","","12",26.6
+"2019","Nova Scotia","Highest level of parental education, certificate/diploma (trades, college/non-university and university)","","12",19
+"2019","Nova Scotia","Highest level of parental education, bachelor's degree or higher","","12",16.1
+"2019","New Brunswick","Household income, first quintile","","13",16
+"2019","New Brunswick","Household income, second quintile","","13",20.8
+"2019","New Brunswick","Household income, third quintile","","13",18.7
+"2019","New Brunswick","Household income, fourth quintile","","13",16.4
+"2019","New Brunswick","Highest level of parental education, high school diploma or less","","13",20.9
+"2019","New Brunswick","Highest level of parental education, certificate/diploma (trades, college/non-university and university)","","13",20.7
+"2019","New Brunswick","Highest level of parental education, bachelor's degree or higher","","13",10.1
+"2019","Quebec","Household income, first quintile","","24",10.9
+"2019","Quebec","Household income, second quintile","","24",14.1
+"2019","Quebec","Household income, third quintile","","24",17.8
+"2019","Quebec","Household income, fourth quintile","","24",18.2
+"2019","Quebec","Household income, fifth quintile","","24",20.1
+"2019","Quebec","Highest level of parental education, high school diploma or less","","24",11.3
+"2019","Quebec","Highest level of parental education, certificate/diploma (trades, college/non-university and university)","","24",18.7
+"2019","Quebec","Highest level of parental education, bachelor's degree or higher","","24",14.2
+"2019","Ontario","Household income, first quintile","","35",8.4
+"2019","Ontario","Household income, second quintile","","35",8.4
+"2019","Ontario","Household income, third quintile","","35",13
+"2019","Ontario","Household income, fourth quintile","","35",12.3
+"2019","Ontario","Household income, fifth quintile","","35",12.9
+"2019","Ontario","Highest level of parental education, high school diploma or less","","35",12.2
+"2019","Ontario","Highest level of parental education, certificate/diploma (trades, college/non-university and university)","","35",13.4
+"2019","Ontario","Highest level of parental education, bachelor's degree or higher","","35",9.1
+"2019","Manitoba","Household income, fourth quintile","","46",17.7
+"2019","Manitoba","Household income, fifth quintile","","46",10
+"2019","Manitoba","Highest level of parental education, certificate/diploma (trades, college/non-university and university)","","46",13.4
+"2019","Manitoba","Highest level of parental education, bachelor's degree or higher","","46",6.6
+"2019","Saskatchewan","Household income, second quintile","","47",21.3
+"2019","Saskatchewan","Household income, third quintile","","47",16.3
+"2019","Saskatchewan","Household income, fourth quintile","","47",14
+"2019","Saskatchewan","Household income, fifth quintile","","47",24.5
+"2019","Saskatchewan","Highest level of parental education, high school diploma or less","","47",15.9
+"2019","Saskatchewan","Highest level of parental education, certificate/diploma (trades, college/non-university and university)","","47",18.4
+"2019","Saskatchewan","Highest level of parental education, bachelor's degree or higher","","47",17.4
+"2019","Alberta","Household income, first quintile","","48",12.3
+"2019","Alberta","Household income, second quintile","","48",11.8
+"2019","Alberta","Household income, third quintile","","48",9.3
+"2019","Alberta","Household income, fourth quintile","","48",12.3
+"2019","Alberta","Household income, fifth quintile","","48",15.8
+"2019","Alberta","Highest level of parental education, high school diploma or less","","48",13.6
+"2019","Alberta","Highest level of parental education, certificate/diploma (trades, college/non-university and university)","","48",17.3
+"2019","Alberta","Highest level of parental education, bachelor's degree or higher","","48",8.3
+"2019","British Columbia","Household income, first quintile","","59",9.3
+"2019","British Columbia","Household income, second quintile","","59",11.8
+"2019","British Columbia","Household income, third quintile","","59",9.7
+"2019","British Columbia","Household income, fourth quintile","","59",15.4
+"2019","British Columbia","Household income, fifth quintile","","59",15.9
+"2019","British Columbia","Highest level of parental education, certificate/diploma (trades, college/non-university and university)","","59",16
+"2019","British Columbia","Highest level of parental education, bachelor's degree or higher","","59",11
+"2023","Canada (excluding territories)","Household income, first quintile","",,7.4
+"2023","Canada (excluding territories)","Household income, second quintile","",,6.9
+"2023","Canada (excluding territories)","Household income, third quintile","",,6.9
+"2023","Canada (excluding territories)","Household income, fourth quintile","",,7.1
+"2023","Canada (excluding territories)","Household income, fifth quintile","",,7.5
+"2023","Canada (excluding territories)","Highest level of parental education, high school diploma or less","",,10.9
+"2023","Canada (excluding territories)","Highest level of parental education, certificate/diploma (trades, college/non-university and university)","",,9.7
+"2023","Canada (excluding territories)","Highest level of parental education, bachelor's degree or higher","",,5
+"2023","Newfoundland and Labrador","Household income, first quintile","","10",17.8
+"2023","Newfoundland and Labrador","Household income, fifth quintile","","10",11.4
+"2023","Newfoundland and Labrador","Highest level of parental education, certificate/diploma (trades, college/non-university and university)","","10",9
+"2023","Newfoundland and Labrador","Highest level of parental education, bachelor's degree or higher","","10",6
+"2023","Nova Scotia","Household income, first quintile","","12",8.7
+"2023","Nova Scotia","Household income, second quintile","","12",9.3
+"2023","Nova Scotia","Household income, third quintile","","12",8.1
+"2023","Nova Scotia","Household income, fourth quintile","","12",8.5
+"2023","Nova Scotia","Household income, fifth quintile","","12",8.6
+"2023","Nova Scotia","Highest level of parental education, high school diploma or less","","12",11.4
+"2023","Nova Scotia","Highest level of parental education, certificate/diploma (trades, college/non-university and university)","","12",12.1
+"2023","Nova Scotia","Highest level of parental education, bachelor's degree or higher","","12",6.3
+"2023","New Brunswick","Household income, first quintile","","13",9.9
+"2023","New Brunswick","Household income, fourth quintile","","13",7.3
+"2023","New Brunswick","Household income, fifth quintile","","13",6.9
+"2023","New Brunswick","Highest level of parental education, high school diploma or less","","13",10.5
+"2023","New Brunswick","Highest level of parental education, certificate/diploma (trades, college/non-university and university)","","13",8.4
+"2023","New Brunswick","Highest level of parental education, bachelor's degree or higher","","13",5.6
+"2023","Quebec","Household income, first quintile","","24",11.1
+"2023","Quebec","Household income, second quintile","","24",13.2
+"2023","Quebec","Household income, third quintile","","24",9.1
+"2023","Quebec","Household income, fourth quintile","","24",9.5
+"2023","Quebec","Household income, fifth quintile","","24",11.9
+"2023","Quebec","Highest level of parental education, high school diploma or less","","24",16.1
+"2023","Quebec","Highest level of parental education, certificate/diploma (trades, college/non-university and university)","","24",12.7
+"2023","Quebec","Highest level of parental education, bachelor's degree or higher","","24",8.7
+"2023","Ontario","Household income, first quintile","","35",5.2
+"2023","Ontario","Household income, second quintile","","35",4.5
+"2023","Ontario","Household income, third quintile","","35",5.4
+"2023","Ontario","Household income, fourth quintile","","35",5
+"2023","Ontario","Household income, fifth quintile","","35",4.7
+"2023","Ontario","Highest level of parental education, high school diploma or less","","35",8.4
+"2023","Ontario","Highest level of parental education, certificate/diploma (trades, college/non-university and university)","","35",7.4
+"2023","Ontario","Highest level of parental education, bachelor's degree or higher","","35",3.2
+"2023","Manitoba","Household income, second quintile","","46",6.9
+"2023","Manitoba","Household income, third quintile","","46",6.8
+"2023","Manitoba","Household income, fourth quintile","","46",5.8
+"2023","Manitoba","Household income, fifth quintile","","46",8.8
+"2023","Manitoba","Highest level of parental education, high school diploma or less","","46",6.8
+"2023","Manitoba","Highest level of parental education, certificate/diploma (trades, college/non-university and university)","","46",7.9
+"2023","Manitoba","Highest level of parental education, bachelor's degree or higher","","46",6.1
+"2023","Saskatchewan","Household income, first quintile","","47",6.3
+"2023","Saskatchewan","Household income, second quintile","","47",9.1
+"2023","Saskatchewan","Household income, third quintile","","47",8
+"2023","Saskatchewan","Household income, fourth quintile","","47",11.3
+"2023","Saskatchewan","Household income, fifth quintile","","47",10.7
+"2023","Saskatchewan","Highest level of parental education, high school diploma or less","","47",10
+"2023","Saskatchewan","Highest level of parental education, certificate/diploma (trades, college/non-university and university)","","47",11.2
+"2023","Saskatchewan","Highest level of parental education, bachelor's degree or higher","","47",6.9
+"2023","Alberta","Household income, first quintile","","48",8.6
+"2023","Alberta","Household income, second quintile","","48",5.4
+"2023","Alberta","Household income, third quintile","","48",6.6
+"2023","Alberta","Household income, fourth quintile","","48",6.6
+"2023","Alberta","Household income, fifth quintile","","48",7.8
+"2023","Alberta","Highest level of parental education, high school diploma or less","","48",13.8
+"2023","Alberta","Highest level of parental education, certificate/diploma (trades, college/non-university and university)","","48",9.3
+"2023","Alberta","Highest level of parental education, bachelor's degree or higher","","48",4
+"2023","British Columbia","Household income, first quintile","","59",10.2
+"2023","British Columbia","Household income, second quintile","","59",3.3
+"2023","British Columbia","Household income, third quintile","","59",7.5
+"2023","British Columbia","Household income, fourth quintile","","59",7.4
+"2023","British Columbia","Household income, fifth quintile","","59",6.6
+"2023","British Columbia","Highest level of parental education, high school diploma or less","","59",9.5
+"2023","British Columbia","Highest level of parental education, certificate/diploma (trades, college/non-university and university)","","59",10.3
+"2023","British Columbia","Highest level of parental education, bachelor's degree or higher","","59",4.8
+"2024","Canada (excluding territories)","Household income, first quintile","",,5.9
+"2024","Canada (excluding territories)","Household income, second quintile","",,4.1
+"2024","Canada (excluding territories)","Household income, third quintile","",,5.6
+"2024","Canada (excluding territories)","Household income, fourth quintile","",,5.7
+"2024","Canada (excluding territories)","Household income, fifth quintile","",,7.4
+"2024","Canada (excluding territories)","Highest level of parental education, high school diploma or less","",,8.5
+"2024","Canada (excluding territories)","Highest level of parental education, certificate/diploma (trades, college/non-university and university)","",,8.1
+"2024","Canada (excluding territories)","Highest level of parental education, bachelor's degree or higher","",,4.1
+"2024","New Brunswick","Highest level of parental education, certificate/diploma (trades, college/non-university and university)","","13",15.8
+"2024","Quebec","Household income, third quintile","","24",10.9
+"2024","Quebec","Household income, fourth quintile","","24",10.9
+"2024","Quebec","Household income, fifth quintile","","24",10.8
+"2024","Quebec","Highest level of parental education, certificate/diploma (trades, college/non-university and university)","","24",10.8
+"2024","Quebec","Highest level of parental education, bachelor's degree or higher","","24",7.6
+"2024","Ontario","Household income, first quintile","","35",5
+"2024","Ontario","Household income, fifth quintile","","35",7.5
+"2024","Ontario","Highest level of parental education, high school diploma or less","","35",7.9
+"2024","Ontario","Highest level of parental education, certificate/diploma (trades, college/non-university and university)","","35",6.8
+"2024","Ontario","Highest level of parental education, bachelor's degree or higher","","35",2.8
+"2024","Saskatchewan","Highest level of parental education, certificate/diploma (trades, college/non-university and university)","","47",9.2
+"2024","Alberta","Highest level of parental education, certificate/diploma (trades, college/non-university and university)","","48",7.9
+"2024","British Columbia","Highest level of parental education, bachelor's degree or higher","","59",5.4
+"2025","Canada (excluding territories)","Household income, first quintile","",,4.1
+"2025","Canada (excluding territories)","Household income, second quintile","",,6.2
+"2025","Canada (excluding territories)","Household income, third quintile","",,5.7
+"2025","Canada (excluding territories)","Household income, fourth quintile","",,6.1
+"2025","Canada (excluding territories)","Household income, fifth quintile","",,4.5
+"2025","Canada (excluding territories)","Highest level of parental education, high school diploma or less","",,7.1
+"2025","Canada (excluding territories)","Highest level of parental education, certificate/diploma (trades, college/non-university and university)","",,7.5
+"2025","Canada (excluding territories)","Highest level of parental education, bachelor's degree or higher","",,3.8
+"2025","Nova Scotia","Highest level of parental education, certificate/diploma (trades, college/non-university and university)","","12",14.1
+"2025","New Brunswick","Highest level of parental education, certificate/diploma (trades, college/non-university and university)","","13",13.1
+"2025","Quebec","Household income, second quintile","","24",9.8
+"2025","Quebec","Household income, third quintile","","24",8.6
+"2025","Quebec","Household income, fourth quintile","","24",11.3
+"2025","Quebec","Household income, fifth quintile","","24",6.6
+"2025","Quebec","Highest level of parental education, certificate/diploma (trades, college/non-university and university)","","24",10.4
+"2025","Quebec","Highest level of parental education, bachelor's degree or higher","","24",6.8
+"2025","Ontario","Household income, second quintile","","35",5.4
+"2025","Ontario","Household income, fifth quintile","","35",3
+"2025","Ontario","Highest level of parental education, certificate/diploma (trades, college/non-university and university)","","35",4.6
+"2025","Ontario","Highest level of parental education, bachelor's degree or higher","","35",2.6
+"2025","Alberta","Highest level of parental education, bachelor's degree or higher","","48",4.8
+"2025","British Columbia","Highest level of parental education, certificate/diploma (trades, college/non-university and university)","","59",10.5
+"2025","British Columbia","Highest level of parental education, bachelor's degree or higher","","59",3.4

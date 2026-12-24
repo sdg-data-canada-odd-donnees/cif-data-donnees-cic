@@ -279,20 +279,20 @@
   score: -4.074400506677082
 12-3-1:
   12-3-1:
-    base_value: 224.964704409885
+    base_value: 228.666627823984
     base_year: 2018.0
-    current_value: 208.777202155365
+    current_value: 211.850866635151
     current_year: 2024.0
     direction: 1
     limit: null
-    progress_value: -0.012368845102910808
-    score: -4.046105637863851
+    progress_value: -0.012649744351783898
+    score: -4.081218043972987
     sign: 1
     status: deterioration
     target: null
     target_year: 2030.0
   progress_status: deterioration
-  score: -4.046105637863851
+  score: -4.081218043972987
 12-4-1:
   12-4-1:
     base_value: 1.43
@@ -1147,18 +1147,18 @@
   3-2-1:
     base_value: 13.2
     base_year: 2019.0
-    current_value: 13.2
-    current_year: 2019.0
+    current_value: 5.3
+    current_year: 2025.0
     direction: -1
     limit: null
-    progress_value: null
-    score: null
+    progress_value: 3.1201195917771485
+    score: 5.0
     sign: 1
-    status: not_available
+    status: target_achieved
     target: 10.0
     target_year: 2025.0
-  progress_status: not_available
-  score: null
+  progress_status: target_achieved
+  score: 5.0
 3-3-1:
   3-3-1:
     base_value: 23.8
@@ -1848,18 +1848,18 @@
   8-6-1:
     base_value: 195772.0
     base_year: 2015.0
-    current_value: 224062.0
-    current_year: 2024.0
+    current_value: 233060.0
+    current_year: 2025.0
     direction: 1
     limit: null
-    progress_value: 0.7373232716587212
-    score: 0.9809263971310793
+    progress_value: 0.8582173434988222
+    score: 1.8444606628777365
     sign: 1
     status: moderate_progress
     target: 244715.0
     target_year: 2026.0
   progress_status: moderate_progress
-  score: 0.9809263971310793
+  score: 1.8444606628777365
 9-1-1:
   9-1-1:
     base_value: 56.9
@@ -1944,18 +1944,18 @@
   9-6-1:
     base_value: 564.0
     base_year: 2015.0
-    current_value: 15445.0
+    current_value: 15470.0
     current_year: 2026.0
     direction: 1
     limit: null
-    progress_value: 1.084021833864394
-    score: 3.4573595571099807
+    progress_value: 1.0846352407831208
+    score: 3.4617410613897537
     sign: 1
     status: substantial_progress
     target: 37929.0
     target_year: 2030.0
   progress_status: substantial_progress
-  score: 3.4573595571099807
+  score: 3.4617410613897537
 9-7-1:
   9-7-1:
     base_value: 58.2
